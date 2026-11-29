@@ -3,7 +3,20 @@
   <img alt="Wealthior Group, the company behind three brands: Wealthior Labs, Wealthior Travel and Wealthior Selection." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/hero-light.svg" width="100%">
 </picture>
 
-**Wealthior Group GmbH** is a Swiss company based in Cham, canton of Zug. It owns and runs three brands, each with its own website, offer and contact.
+**Wealthior Group GmbH** is a Swiss company based in Cham, canton of Zug. It owns and runs three brands, each with its own website, offer and contact. The core business is Wealthior Labs: software, apps and websites for Swiss SMEs, at a fixed price, from the first call to operations.
+
+<a href="https://labs.wealthior-group.ch/en/intro-call"><img alt="Book a free 30-minute intro call" src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/btn-call.svg"></a>&nbsp;&nbsp;<a href="https://labs.wealthior-group.ch/en/references"><img alt="All references" src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/btn-refs.svg"></a>
+
+## What we build
+
+<a href="https://labs.wealthior-group.ch/en"><img alt="Wealthior Labs builds custom software, apps and websites and runs operations. The price is fixed before the work begins." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/services.svg" width="100%"></a>
+
+## Selected work
+
+<a href="https://www.gisingroup.ch"><img alt="Gisin Group: Website relaunch. WordPress relaunch with its own child theme, moved to Infomaniak. Home page from 11.4 to 2.0 MB. Live since 11/2026." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/work-gisin.svg" width="49%"></a> <a href="https://pernotto.ch"><img alt="Pernotto: Own product. Software for small hotels: check-in, rooms and invoices. In pilot operation since 05/2026. Shown with demo data." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/work-pernotto.svg" width="49%"></a>
+<a href="https://fahrschule-francesco.ch"><img alt="Fahrschule Francesco: Website and Android app. Website with Next.js and Sanity CMS for a driving school with two locations, plus its own Android app." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/work-fahrschule.svg" width="49%"></a> <a href="https://michael-ettlin.ch"><img alt="Michael Ettlin: Personal website. Personal website built with Next.js, with a wall of photos as the opening." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/work-ettlin.svg" width="49%"></a>
+
+<img alt="R. Gisin, Managing Director, Gisin Group: Working with Wealthior Labs exceeded our expectations on every level. From the first request to the finished website the communication was exemplary, fast, transparent and solution-oriented. You can feel the genuine passion for good results." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/quote-1.svg" width="49%"> <img alt="P. Stulz, Client, website template for local party branches: Finally a website that looks modern and is simple to maintain. Wealthior Labs understood what we wanted and delivered it cleanly, and we now edit the content ourselves in the CMS." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/quote-2.svg" width="49%">
 
 ## Brands
 
@@ -28,11 +41,9 @@
 </picture>
 </a>
 
-## Open source
+## Team
 
-[**marketplace**](https://github.com/Wealthior-Group/marketplace), a public index of Claude Code plugins, skills and agents, fed by GitHub webhooks.
-
-Most of our work is client code and therefore private.
+<img alt="The five shareholders of Wealthior Group: Roberto Mazzotta, Founder, Managing Director, Engineering; Michael Ettlin, Co-Founder, Business Development, Sales; Norwin Ettlin, Co-Founder, Business Development, Automations; Raphael Knörr, Co-Founder, Engineering, Innovation; Fabienne Affentranger, Co-Founder, Finance, Operations." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/team.svg" width="100%">
 
 ## Company
 
@@ -43,8 +54,12 @@ Most of our work is client code and therefore private.
 
 Five shareholders, managing director Roberto Mazzotta. Registered in the commercial register of the canton of Zug.
 
+## Open source
+
+[**marketplace**](https://github.com/Wealthior-Group/marketplace), a public index of Claude Code plugins, skills and agents, fed by GitHub webhooks. Most of our work is client code and therefore private.
+
 ## Contact
 
-[info@wealthior-group.ch](mailto:info@wealthior-group.ch) &nbsp;&nbsp; [wealthior-group.ch](https://wealthior-group.ch) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/company/wealthior-group)
+[Book a free intro call](https://labs.wealthior-group.ch/en/intro-call) &nbsp;&nbsp; [info@wealthior-group.ch](mailto:info@wealthior-group.ch) &nbsp;&nbsp; [wealthior-group.ch](https://wealthior-group.ch) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/company/wealthior-group)
 
 <sub>Wealthior Group GmbH, Sinserstrasse 67, 6330 Cham, Switzerland. UID CHE-155.754.899</sub>
