@@ -1,58 +1,50 @@
-# Wealthior Group
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/hero-dark.svg">
+  <img alt="Wealthior Group, the company behind three brands: Wealthior Labs, Wealthior Travel and Wealthior Selection." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/hero-light.svg" width="100%">
+</picture>
 
-**Wealthior Group GmbH** is a Swiss holding company based in Zug.
-We build, operate, and grow specialized brands across tech, commerce, travel, and media.
+**Wealthior Group GmbH** is a Swiss company based in Cham, canton of Zug. It owns and runs three brands, each with its own website, offer and contact.
 
-Focused growth. Building brands. Creating value.
+## Brands
 
-## What We Do
+<a href="https://labs.wealthior-group.ch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-labs-dark.svg">
+  <img alt="Wealthior Labs: Software, apps and websites for Swiss SMEs, plus automation and AI for recurring work. From analysis to operations, at a fixed price." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-labs-light.svg" width="100%">
+</picture>
+</a>
 
-Wealthior Group brings together multiple business units under one roof — each with its own focus, all with the same commitment to quality. Across all units we prioritize:
+<a href="https://www.wealthiortravel.ch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-travel-dark.svg">
+  <img alt="Wealthior Travel: Places to stay and destinations, tested first-hand, with the facts you want before you book: price, Wi-Fi, workspace and noise." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-travel-light.svg" width="100%">
+</picture>
+</a>
 
-- Clear positioning and premium brand presence
-- High-quality delivery and measurable outcomes
-- Lean operations, automation, and repeatable processes
-- Long-term thinking and sustainable growth
+<a href="https://selection.wealthior-group.ch">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-selection-dark.svg">
+  <img alt="Wealthior Selection: Wines from Cantina Aru in Sardinia, imported directly to Switzerland. Orders currently on request." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/brand-selection-light.svg" width="100%">
+</picture>
+</a>
 
-## Business Units
+## Open source
 
-### Core
+[**marketplace**](https://github.com/Wealthior-Group/marketplace), a public index of Claude Code plugins, skills and agents, fed by GitHub webhooks.
 
-- **[Wealthior Labs](https://wealthior-group.ch/en/labs)**
-  Web applications, AI integrations, chatbots, workflow automations, and AI coaching.
-  Directly from the developer, remote worldwide, no agency overhead.
+Most of our work is client code and therefore private.
 
-### Portfolio
+## Company
 
-- **[Wealthior Selection](https://wealthior-group.ch/en/selection)**
-  Curated goods and commerce.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/labels-dark.svg">
+  <img alt="Swiss Made Software +AI label for Wealthior Labs. Member of the Swiss Startup Association." src="https://raw.githubusercontent.com/Wealthior-Group/.github/main/profile/assets/labels-light.svg" width="100%">
+</picture>
 
-- **[Wealthior Travel](https://wealthior-group.ch/en/travel)**
-  Travel content, guides, and experiences built around real journeys.
-
-- **[Wealthior Media](https://wealthior-group.ch/en/media)**
-  Content production and brand media for modern platforms.
-
-- **[Wealthior RealEstate](https://wealthior-group.ch/en/realestate)**
-  Real estate investments with a focus on long-term value.
-
-- **[Wealthior Ventures](https://wealthior-group.ch/en/ventures)**
-  Select investments and participations aligned with our strategic direction.
-
-## Our Approach
-
-- **Build** — Create products and services that solve real problems.
-- **Operate** — Turn ideas into systems that run and scale.
-- **Invest** — Deploy capital into assets and ventures with long-term upside.
+Five shareholders, managing director Roberto Mazzotta. Registered in the commercial register of the canton of Zug.
 
 ## Contact
 
-For projects, partnerships, or general inquiries:
+[info@wealthior-group.ch](mailto:info@wealthior-group.ch) &nbsp;&nbsp; [wealthior-group.ch](https://wealthior-group.ch) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/company/wealthior-group)
 
-- 📧 info@wealthior-group.ch
-- 🌐 [wealthior-group.ch](https://wealthior-group.ch)
-- 💼 [LinkedIn](https://www.linkedin.com/company/wealthior-group)
-
----
-
-© Wealthior Group GmbH, Zug, Switzerland. All rights reserved.
+<sub>Wealthior Group GmbH, Sinserstrasse 67, 6330 Cham, Switzerland. UID CHE-155.754.899</sub>
